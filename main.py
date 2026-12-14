@@ -33,6 +33,8 @@ def validate(line: str) -> None:
     assert line == line.strip(), "no leading/trailing whitespace"
     assert "  " not in line, "no double spaces"
     assert 20 <= len(line.split()) <= 35, "one breath, not a paragraph"
+    assert "merry-go-round" in line, "the door becomes a fairground ride"
+    assert line.startswith("Sorry I'm late"), "open like a real apology"
 
 
 def main() -> None:
